@@ -1,0 +1,93 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================
+# Deep Learning Model Files
+# ===========================
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.keras
+*.engine
+
+# ===========================
+# Training Outputs
+# ===========================
+runs/
+wandb/
+logs/
+checkpoints/
+weights/
+
+# ===========================
+# Dataset Files (Optional)
+# Uncomment if datasets are present
+# ===========================
+# datasets/
+# data/
+# images/
+# labels/
+
+# ===========================
+# Temporary Files
+# ===========================
+*.log
+*.tmp
+*.temp
+*.bak
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Python Packaging
+# ===========================
+build/
+dist/
+*.egg-info/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
+
+# ===========================
+# PyTorch Cache
+# ===========================
+.cache/
+torch_cache/
+
+# ===========================
+# Miscellaneous
+# ===========================
+*.swp
+*.swo
